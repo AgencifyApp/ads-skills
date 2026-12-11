@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "agencify": {
+      "type": "http",
+      "url": "https://www.agencifyapp.com/api/mcp"
+    }
+  }
+}

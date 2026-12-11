@@ -1,0 +1,17 @@
+{
+  "name": "agencifyapp",
+  "owner": {
+    "name": "Agencify",
+    "url": "https://www.agencifyapp.com/en/mcp?utm_source=github&utm_medium=skills&utm_content=claude-plugin"
+  },
+  "description": "Ready-made ad jobs for your AI assistant: find wasted spend, audit Google Ads and Meta Ads accounts, check budget pacing. Each skill reads your accounts through Agencify and changes something only after you say yes.",
+  "plugins": [
+    {
+      "name": "agencify-ads",
+      "source": "./",
+      "description": "Ready-made ad jobs for your AI assistant: find wasted spend, audit Google Ads and Meta Ads accounts, check budget pacing. Each skill reads your accounts through Agencify and changes something only after you say yes.",
+      "version": "0.1.0",
+      "homepage": "https://www.agencifyapp.com/en/mcp?utm_source=github&utm_medium=skills&utm_content=claude-plugin"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "agencifyapp",
+  "interface": {
+    "displayName": "Agencify Ads"
+  },
+  "plugins": [
+    {
+      "name": "agencify-ads",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
